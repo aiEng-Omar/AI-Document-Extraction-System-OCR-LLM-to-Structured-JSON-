@@ -1,0 +1,7 @@
+Flask
+pillow
+langchain-openai
+pytesseract
+python-dotenv
+streamlit
+numpy
